@@ -1,0 +1,32 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;background:#0a0f1e;color:#e8ecf8}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 28px 4px}
+.brand{display:flex;gap:14px;align-items:center}.brand img{width:46px;height:46px}
+h1{margin:0;font-size:30px;letter-spacing:-.5px}header p{margin:2px 0 0;color:#93a0c2}
+.badge{padding:7px 14px;border-radius:999px;font-weight:700;font-size:13px;background:#3a2b00;color:#ffd166;border:1px solid #ffd16655}
+.badge.live{background:#003a24;color:#3ddc97;border-color:#3ddc9755}
+.note{margin:6px 28px;color:#93a0c2;font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;padding:14px 28px}
+.kpi{background:#121a33;border:1px solid #22305c;border-radius:16px;padding:16px}
+.kpi b{display:block;font-size:24px;margin-top:4px}.kpi span{color:#93a0c2;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+main{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:0 28px 20px}
+.card{background:#121a33;border:1px solid #22305c;border-radius:16px;padding:18px}
+.card.wide{grid-column:1/-1}h2{margin:0 0 14px;font-size:18px}h2 span{color:#93a0c2;font-size:12px;font-weight:500}
+.hint{color:#93a0c2;font-size:13px;line-height:1.5}
+.narr{display:grid;grid-template-columns:170px 1fr 76px;gap:10px;align-items:center;margin:9px 0;font-size:13px}
+.bar{height:12px;background:#0a0f1e;border-radius:6px;position:relative;overflow:hidden}
+.bar i{position:absolute;top:0;bottom:0;border-radius:6px}
+.sig{font-size:11px;color:#ffd166}.pos{color:#3ddc97}.neg{color:#ff6b81}
+.stages{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;text-align:center}
+.stage{background:#0a0f1e;border-radius:12px;padding:14px 6px}.stage b{display:block;font-size:28px}
+.stage span{color:#93a0c2;font-size:12px;text-transform:capitalize}
+.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:9px 8px;text-align:right;border-bottom:1px solid #1c2850;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}th{color:#93a0c2;font-weight:600}
+.pill{padding:2px 9px;border-radius:999px;font-size:11px;font-weight:700}
+.newborn{background:#3a2b00;color:#ffd166}.heating{background:#2b1a4d;color:#b79cff}
+.established{background:#003a24;color:#3ddc97}.fading{background:#3d0f1c;color:#ff6b81}
+.health{font-weight:800}pre{white-space:pre-wrap;background:#0a0f1e;border-radius:12px;padding:14px;line-height:1.55;font-size:13px}
+button{background:#14f195;color:#06281a;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer;margin:4px 6px 4px 0}
+button:hover{filter:brightness(1.08)}input{width:100%;padding:11px;border-radius:10px;border:1px solid #22305c;background:#0a0f1e;color:#e8ecf8;margin-bottom:8px}
+footer{padding:0 28px 26px;color:#5f6d94;font-size:12px}
+@media(max-width:900px){main{grid-template-columns:1fr}.narr{grid-template-columns:120px 1fr 64px}}

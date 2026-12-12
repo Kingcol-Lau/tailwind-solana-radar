@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailwind — Solana Long-Tail Rotation Radar</title>
+<link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header>
+  <div class="brand"><img src="/static/icon.svg" alt=""><div>
+    <h1>Tailwind</h1><p>Solana long-tail rotation radar</p></div></div>
+  <div id="mode" class="badge">loading…</div>
+</header>
+<p id="mode-note" class="note"></p>
+
+<section class="kpis" id="kpis"></section>
+
+<main>
+  <section class="card">
+    <h2>Narrative rotation <span>money flow vs search attention</span></h2>
+    <div id="narratives"></div>
+    <p class="hint">“Money first” = category market cap rising before searches notice.
+    “Attention trap” = searches hot while money leaves. That gap is the tradeable,
+    shareable signal.</p>
+  </section>
+
+  <section class="card">
+    <h2>Long-tail survival stages</h2>
+    <div id="stages" class="stages"></div>
+    <p class="hint">Pools classified by age, liquidity depth, turnover and buy pressure.
+    Most launches die as newborns; health separates survivors from exit liquidity.</p>
+  </section>
+
+  <section class="card wide">
+    <h2>Solana pools by health score</h2>
+    <div class="tablewrap"><table id="pools">
+      <thead><tr><th>Pool</th><th>Stage</th><th>Health</th><th>Price</th>
+      <th>Liquidity</th><th>24h volume</th><th>Turnover</th><th>Buy ratio</th>
+      <th>24h Δ</th><th>Age</th></tr></thead><tbody></tbody>
+    </table></div>
+  </section>
+
+  <section class="card">
+    <h2>Daily recap <span>built to share</span></h2>
+    <pre id="recap"></pre>
+    <button id="copy">Copy recap</button>
+    <button id="card">Download share card (PNG)</button>
+    <canvas id="sharecard" width="1200" height="675" hidden></canvas>
+  </section>
+
+  <section class="card">
+    <h2>Wallet exposure check <span>read-only</span></h2>
+    <p class="hint">Paste any Solana address. We read balance + token accounts via
+    public RPC and cross-check holdings against the pools above. No signing, no spend.</p>
+    <input id="wallet" placeholder="Solana address…" autocomplete="off">
+    <button id="check">Check exposure</button>
+    <div id="wallet-result"></div>
+  </section>
+</main>
+
+<footer>Data provided by CoinGecko API · On-chain data provided by GeckoTerminal (CoinGecko Onchain) ·
+Solana mainnet RPC (read-only) · Not financial advice.</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>
